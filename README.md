@@ -65,12 +65,6 @@ The dataset was augmented offline to improve model performance.
 
 ## ⚙️ Installation
 
-Clone the repository:
-
-```
-git clone https://github.com/yourusername/Plant-Disease-Recognition.git
-```
-
 Move to project folder:
 
 ```
