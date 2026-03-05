@@ -1,0 +1,38 @@
+# Dataset
+# Plant_Diea
+Plant_Dieases_Datasets/
+dataset/
+data/
+
+# Model files
+*.h5
+*.keras
+
+*.tflite
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+env/
+
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# Training history
+*.json
